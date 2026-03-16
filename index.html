@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clock App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="overlay"></div>
+    
+    <main class="container">
+        <section id="quote-section" class="quote-container">
+            <div class="quote-content">
+                <p id="quote-text" class="quote-text">“The science of operations, as derived from mathematics more especially, is a science of itself.”</p>
+                <p id="quote-author" class="quote-author">Ada Lovelace</p>
+            </div>
+            <img src="icon-refresh.svg" alt="refresh" class="refresh-icon" id="refresh-quote">
+        </section>
+
+        <section class="clock-container">
+            <div class="time-info">
+                <div class="greeting">
+                    <img id="status-icon" src="icon-sun.svg" alt="sun">
+                    <span id="greeting-text">GOOD MORNING, IT'S CURRENTLY</span>
+                </div>
+                <h1 class="time">
+                    <span id="hour-min">00:00</span><span class="timezone-short" id="tz-short">...</span>
+                </h1>
+                <p class="location" id="location-text">FETCHING LOCATION...</p>
+            </div>
+
+            <button id="toggle-btn" class="expand-btn">
+                <span id="btn-text">MORE</span>
+                <div class="arrow-circle">
+                    <img id="arrow-icon" src="icon-arrow-down.svg" alt="arrow">
+                </div>
+            </button>
+        </section>
+    </main>
+
+    <footer id="details-panel" class="details">
+        <div class="details-content">
+            <div class="column">
+                <div class="detail-item">
+                    <span class="label">CURRENT TIMEZONE</span>
+                    <p id="full-timezone" class="value">---</p>
+                </div>
+                <div class="detail-item">
+                    <span class="label">DAY OF THE YEAR</span>
+                    <p id="day-of-year" class="value">---</p>
+                </div>
+            </div>
+            <div class="vertical-line"></div>
+            <div class="column">
+                <div class="detail-item">
+                    <span class="label">DAY OF THE WEEK</span>
+                    <p id="day-of-week" class="value">---</p>
+                </div>
+                <div class="detail-item">
+                    <span class="label">WEEK NUMBER</span>
+                    <p id="week-number" class="value">---</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
