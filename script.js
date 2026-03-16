@@ -19,7 +19,7 @@ async function getLocation() {
         console.error("Ошибка геолокации:", error);
         document.getElementById('location-text').textContent = "IN TBILISI, GE";
         document.getElementById('tz-short').textContent = "GET";
-        document.getElementById('full-timezone').textContent = "Asia/Tbilisi";
+        document.getElementById('full-timezone').textContent = "Evrope/Tbilisi";
     }
 }
 
